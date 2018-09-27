@@ -1,5 +1,3 @@
-## Structure and Details
-
 The config file is a set of key-value pairs in JSON format. A collection of sample config files are provided [here](./agant/configs/)
 
 The basic structure of the `config` json file is as follows,
